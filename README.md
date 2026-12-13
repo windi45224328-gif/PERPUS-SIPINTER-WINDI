@@ -4,6 +4,13 @@
 
 Aplikasi ini dibuat dengan Python dan Streamlit. Data disimpan di file SQLite bernama `perpustakaan.db`. File database dibuat otomatis saat aplikasi pertama kali dijalankan.
 
+## Anggota Kelompok
+
+1. Febe Galih A. (4.52.24.3.10)
+2. Saffa Adeline (4.52.24.3.24)
+3. Talitha Dafa A. (4.52.24.3.27)
+4. Windi Aprilia S. (4.52.24.3.28)
+
 ## Fitur
 
 - **Dashboard** — ringkasan jumlah buku, peminjaman aktif, keterlambatan, dan denda.
