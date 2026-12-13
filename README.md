@@ -116,13 +116,31 @@ Jika variabel ini tidak diisi, aplikasi tetap berjalan. Pesan WhatsApp hanya gag
 
 ## Menjalankan uji
 
+Uji butuh file `perpustakaan.db` di folder proyek, karena setiap uji menyalin file itu ke database sementara. File ini tidak ada di Git (ada di `.gitignore`). Jadi setelah clone, buat dulu database-nya.
+
+Pilih salah satu cara berikut.
+
+Cara 1 — jalankan aplikasi sekali, lalu hentikan dengan `Ctrl+C`:
+
+```bash
+streamlit run app.py
+```
+
+Cara 2 — buat database tanpa membuka aplikasi:
+
+```bash
+python -c "import database; database.inisialisasi()"
+```
+
+Setelah `perpustakaan.db` ada di folder proyek (sebelah `database.py`), jalankan uji:
+
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-Uji memakai `streamlit.testing`. Pastikan `perpustakaan.db` sudah ada, karena uji menyalin file itu ke database sementara.
+Uji memakai `streamlit.testing` dari paket Streamlit di `requirements.txt`.
 
 ## Catatan
 
-- `perpustakaan.db` tidak disimpan di Git karena ada di `.gitignore`. Database dibuat ulang saat aplikasi dijalankan.
+- `perpustakaan.db` tidak disimpan di Git karena ada di `.gitignore`. Database dibuat ulang saat aplikasi atau `database.inisialisasi()` dijalankan.
 - Jangan gunakan password bawaan atau lemah di lingkungan nyata.
